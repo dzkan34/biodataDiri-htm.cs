@@ -1,0 +1,35 @@
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+.highlight {
+    background-color: rgb(231, 231, 173);
+    font-weight: bold;
+}
+#judul-utama{
+    background-color: rgb(173, 228, 230);
+    color: darkblue;
+    text-align: center;
+    font-weight:border;
+}
+#highlight2{
+    background-color:rgb(98, 171, 200);
+    color:navy;
+    font-weight:300;
+    font-family:'Times New Roman', Times, serif;
+}
+#highlight3{
+    background-color: bisque;
+    color:brown;
+    font-style:oblique;
+}
+#highlight4{
+    background-color:rgb(216, 182, 234);
+    color:darkgreen;
+    font-style:unset;
+}
+.yang-lain{
+    background-color: rgb(250, 235, 209);
+    color:maroon;
+    font-weight: bold;
+}

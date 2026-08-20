@@ -1,0 +1,21 @@
+h1,h2,h3{
+    color:chocolate;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:left;
+}
+
+h4,h5,h6{
+    color:khaki;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: left;
+}
+
+.hexavolt{
+    background-coolor: maroon;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#rpl6{
+    background-color: navy;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
